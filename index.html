@@ -43,7 +43,7 @@
 <body class="overflow-x-hidden">
 
     <!-- ========================================== -->
-    <!-- МЕТОДИЧКА ОНПУ 2017: ПРОЕКТУВАННЯ ВЕБ-САЙТУ -->
+    <!-- ПРОЕКТУВАННЯ ВЕБ-САЙТУ -->
     <!-- Актори системи: Клієнт (Customer), Адміністратор (Admin) -->
     <!-- ========================================== -->
 
@@ -202,7 +202,7 @@
                 <div class="h-1 w-20 bg-[#F3D1D1] mx-auto rounded-full"></div>
             </div>
 
-            <!-- Модульна сітка: 3 десерти + 1 Баннер зі знижкою (як на макеті!) -->
+            <!-- Модульна сітка: 3 десерти + 1 Баннер зі знижкою -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                 
                 <!-- Фаворит 1 -->
@@ -368,7 +368,7 @@
 
     <!-- ==================== ІНТЕРАКТИВНІ МОДАЛЬНІ ВІКНА КЛІЄНТА ==================== -->
 
-    <!-- 1. СЛАЙДЕР КОШИКА -->
+    <!-- СЛАЙДЕР КОШИКА -->
     <div id="cart-drawer" class="fixed inset-0 z-50 overflow-hidden hidden" aria-labelledby="slide-over-title" role="dialog" aria-modal="true">
         <div class="absolute inset-0 overflow-hidden">
             <div onclick="toggleCart(false)" class="absolute inset-0 bg-[#5C3E3E]/40 backdrop-blur-sm transition-opacity" aria-hidden="true"></div>
@@ -408,7 +408,7 @@
         </div>
     </div>
 
-    <!-- 2. МОДАЛЬНЕ ВІКНО ОФОРМЛЕННЯ ЗАМОВЛЕННЯ (ЧЕКАУТ З LIQPAY) -->
+    <!--  МОДАЛЬНЕ ВІКНО ОФОРМЛЕННЯ ЗАМОВЛЕННЯ (ЧЕКАУТ З LIQPAY) -->
     <div id="checkout-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden">
         <div onclick="closeCheckoutModal()" class="absolute inset-0 bg-[#5C3E3E]/55 backdrop-blur-xs"></div>
         <div class="relative bg-white rounded-2xl max-w-lg w-full mx-4 overflow-hidden shadow-2xl z-10 border border-[#F3D1D1]/50 transform transition-all max-h-[90vh] flex flex-col">
@@ -525,9 +525,9 @@
     </div>
 
 
-    <!-- ==================== ПАНЕЛЬ АДМІНІСТРАТОРА (МЕТОДИЧКА ОНПУ: РОЗДІЛ 4) ==================== -->
+    <!-- ==================== ПАНЕЛЬ АДМІНІСТРАТОРА ==================== -->
 
-    <!-- 4. МОДАЛЬНЕ ВІКНО АВТОРИЗАЦІЇ АДМІНІСТРАТОРА (SECURITY VIEW) -->
+    <!--  МОДАЛЬНЕ ВІКНО АВТОРИЗАЦІЇ АДМІНІСТРАТОРА (SECURITY VIEW) -->
     <div id="login-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden">
         <div onclick="closeLoginModal()" class="absolute inset-0 bg-[#5C3E3E]/60 backdrop-blur-md"></div>
         <div class="relative bg-white rounded-2xl max-w-sm w-full mx-4 overflow-hidden shadow-2xl z-10 border border-[#F3D1D1]/60 transform transition-all p-8">
@@ -564,7 +564,7 @@
         </div>
     </div>
 
-    <!-- 5. ПАНЕЛЬ УПРАВЛІННЯ АДМІНІСТРАТОРА (ВЕЛИКИЙ ЕКРАННИЙ ІНТЕРФЕЙС) -->
+    <!-- ПАНЕЛЬ УПРАВЛІННЯ АДМІНІСТРАТОРА (ВЕЛИКИЙ ЕКРАННИЙ ІНТЕРФЕЙС) -->
     <div id="admin-dashboard" class="fixed inset-0 z-50 bg-[#FAF0F0] overflow-y-auto hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <!-- Верхня панель адмінки -->
@@ -648,7 +648,7 @@
         </div>
     </div>
 
-    <!-- 6. ГАРНЕ СПОВІЩЕННЯ (ЗВОРОТНИЙ ЗВ'ЯЗОК) -->
+    <!-- ГАРНЕ СПОВІЩЕННЯ (ЗВОРОТНИЙ ЗВ'ЯЗОК) -->
     <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-10 opacity-0 transition-all duration-300 pointer-events-none">
         <div class="bg-[#5C3E3E] text-white px-6 py-4 rounded-xl shadow-2xl flex items-center gap-3">
             <div class="p-1 bg-[#FAF0F0]/10 rounded-full">
@@ -668,7 +668,7 @@
         let cart = [];
 
         // ==========================================
-        // МЕТОДИЧКА ОНПУ 2017: ПРЕДСТАВЛЕННЯ ДАНИХ (DATA VIEW)
+        // РЕДСТАВЛЕННЯ ДАНИХ (DATA VIEW)
         // Об'єкти доменної моделі (Product, Order) зберігаються локально (RWA Архетип)
         // ==========================================
         const DEFAULT_PRODUCTS = [
@@ -887,7 +887,7 @@
         }
 
         // ==========================================
-        // МЕТОДИЧКА ОНПУ 2017: СТРАТЕГІЇ БЕЗПЕКИ ТА ЗОВНІШНІ ІНТЕРФЕЙСИ (SECURITY & INTERFACES)
+        // СТРАТЕГІЇ БЕЗПЕКИ ТА ЗОВНІШНІ ІНТЕРФЕЙСИ (SECURITY & INTERFACES)
         // Інтеграція платіжної системи Liqpay за протоколом шифрування CryptoJS
         // ==========================================
         function handleLiqPayPayment(event) {
@@ -1030,7 +1030,7 @@
         }
 
         // ==========================================
-        // МЕТОДИЧКА ОНПУ 2017: РОЗДІЛ 4 (АВТОРИЗАЦІЯ АДМІНІСТРАТОРА)
+        // АВТОРИЗАЦІЯ АДМІНІСТРАТОРА
         // Запобігання витоку інформації за допомогою загального повідомлення про помилку
         // ==========================================
         function openLoginModal() {
